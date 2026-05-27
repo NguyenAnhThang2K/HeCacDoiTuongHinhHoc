@@ -1,0 +1,14 @@
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\bin\Debug\net9.0\Hệ các đối tượng hình học.exe
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\bin\Debug\net9.0\Hệ các đối tượng hình học.deps.json
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\bin\Debug\net9.0\Hệ các đối tượng hình học.runtimeconfig.json
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\bin\Debug\net9.0\Hệ các đối tượng hình học.dll
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\bin\Debug\net9.0\Hệ các đối tượng hình học.pdb
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.AssemblyInfoInputs.cache
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.AssemblyInfo.cs
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.csproj.CoreCompileInputs.cache
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.dll
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\refint\Hệ các đối tượng hình học.dll
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.pdb
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\Hệ các đối tượng hình học.genruntimeconfig.cache
+C:\Users\nguye\RiderProjects\Hệ các đối tượng hình học\Hệ các đối tượng hình học\obj\Debug\net9.0\ref\Hệ các đối tượng hình học.dll
